@@ -10,7 +10,7 @@ Best for home or small office.
 
 In my probably less than complete testing it appeared very robust and works great.
 
-With TLS enabled, for Trunk 1 need to forward only media port (configurable). Without TLS - also a SIP port. Tested behind NAT with SIP.Linphone.org
+Tested behind NAT with SIP.Linphone.org
 
 ## Highlights:
 - Configuration and monitoring is over USB Serial ANSI terminal.
