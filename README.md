@@ -10,7 +10,7 @@ Best for home or small office.
 
 In my probably less than complete testing it appeared very robust and works great.
 
-Tested behind NAT with SIP.Linphone.org
+Trunk 1 tested behind NAT with SIP.Linphone.org
 
 ## Highlights:
 - Configuration and monitoring is over USB Serial ANSI terminal.
